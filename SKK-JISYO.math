@@ -1,0 +1,783 @@
+;;; -*- coding: utf-8 -*-
+;; okuri-ari entries.
+;; okuri-nasi entries.
+!! /‼;DOUBLE EXCLAMATION MARK/
++- /±;PLUS-MINUS SIGN/
+-+ /∓;MINUS-OR-PLUS SIGN/
+-> /→;RIGHTWARDS ARROW/
+... /…;HORIZONTAL ELLIPSIS/
+:: /∷;PROPORTION/
+:= /≔;COLON EQUALS/
+<< /≪;MUCH LESS-THAN/
+<= /≤;LESS-THAN OR EQUAL TO/
+>= /≥;GREATER-THAN OR EQUAL TO/
+>> /≫;MUCH GREATER-THAN/
+2root /√;SQUARE ROOT/
+3root /∛;CUBE ROOT/
+4root /∜;FOURTH ROOT/
+AA /Å;ANGSTROM SIGN/
+Alpha /Α;GREEK CAPITAL LETTER ALPHA/
+Bar /̿;COMBINING DOUBLE OVERLINE/
+Beta /Β;GREEK CAPITAL LETTER BETA/
+Biconditional /⇔;LEFT RIGHT DOUBLE ARROW/
+Cap /⋒;DOUBLE INTERSECTION/
+Chi /Χ;GREEK CAPITAL LETTER CHI/
+Colon /∷;PROPORTION/
+Cup /⋓;DOUBLE UNION/
+Dd /ⅅ;DOUBLE-STRUCK ITALIC CAPITAL D/
+Delta /Δ;GREEK CAPITAL LETTER DELTA/
+Deltaeq /≜;DELTA EQUAL TO/
+Digamma /Ϝ;GREEK LETTER DIGAMMA/
+Downarrow /⇓;DOWNWARDS DOUBLE ARROW/
+Epsilon /Ε;GREEK CAPITAL LETTER EPSILON/
+Eta /Η;GREEK CAPITAL LETTER ETA/
+G /Γ;GREEK CAPITAL LETTER GAMMA/
+Gamma /Γ;GREEK CAPITAL LETTER GAMMA/
+Im /ℑ;BLACK-LETTER CAPITAL I/
+Implication /⇒;RIGHTWARDS DOUBLE ARROW/
+Implies /⇒;RIGHTWARDS DOUBLE ARROW/
+Intersection /⋂;N-ARY INTERSECTION/
+Iota /Ι;GREEK CAPITAL LETTER IOTA/
+Kappa /Κ;GREEK CAPITAL LETTER KAPPA/
+LF /Ⓛ;CIRCLED LATIN CAPITAL LETTER L/
+Lambda /Λ;GREEK CAPITAL LETTER LAMDA/
+Leftarrow /⇐;LEFTWARDS DOUBLE ARROW/
+Leftrightarrow /⇔;LEFT RIGHT DOUBLE ARROW/
+Lleftarrow /⇚;LEFTWARDS TRIPLE ARROW/
+Longleftarrow /⟸;LONG LEFTWARDS DOUBLE ARROW/
+Longleftrightarrow /⟺;LONG LEFT RIGHT DOUBLE ARROW/
+Longrightarrow /⟹;LONG RIGHTWARDS DOUBLE ARROW/
+Lsh /↰;UPWARDS ARROW WITH TIP LEFTWARDS/
+Mu /Μ;GREEK CAPITAL LETTER MU/
+Nu /Ν;GREEK CAPITAL LETTER NU/
+O /Ο;GREEK CAPITAL LETTER OMICRON/
+Omega /Ω;GREEK CAPITAL LETTER OMEGA/
+Omicron /Ο;GREEK CAPITAL LETTER OMICRON/
+Phi /Φ;GREEK CAPITAL LETTER PHI/
+Pi /Π;GREEK CAPITAL LETTER PI/
+Psi /Ψ;GREEK CAPITAL LETTER PSI/
+Rangle /⟫;MATHEMATICAL RIGHT DOUBLE ANGLE BRACKET/
+Rbrack /⟧;MATHEMATICAL RIGHT WHITE SQUARE BRACKET/
+Re /ℜ;BLACK-LETTER CAPITAL R/
+Rho /Ρ;GREEK CAPITAL LETTER RHO/
+Rightarrow /⇒;RIGHTWARDS DOUBLE ARROW/
+Rrightarrow /⇛;RIGHTWARDS TRIPLE ARROW/
+Rsh /↱;UPWARDS ARROW WITH TIP RIGHTWARDS/
+Sigma /Σ;GREEK CAPITAL LETTER SIGMA/
+Subset /⋐;DOUBLE SUBSET/
+Supset /⋑;DOUBLE SUPERSET/
+Tau /Τ;GREEK CAPITAL LETTER TAU/
+TeX /Ⓣ;CIRCLED LATIN CAPITAL LETTER T/
+Theta /Θ;GREEK CAPITAL LETTER THETA/
+Ubar /̳;COMBINING DOUBLE LOW LINE/
+Union /⋃;N-ARY UNION/
+Uparrow /⇑;UPWARDS DOUBLE ARROW/
+Updownarrow /⇕;UP DOWN DOUBLE ARROW/
+Upsilon /Υ;GREEK CAPITAL LETTER UPSILON/
+Vert /‖;DOUBLE VERTICAL LINE/
+Vmatrix /⒩;PARENTHESIZED LATIN SMALL LETTER N/
+Vvdash /⊪;TRIPLE VERTICAL BAR RIGHT TURNSTILE/
+Xi /Ξ;GREEK CAPITAL LETTER XI/
+Zeta /Ζ;GREEK CAPITAL LETTER ZETA/
+above /┴;BOX DRAWINGS LIGHT UP AND HORIZONTAL/
+acute /́;COMBINING ACUTE ACCENT/
+adjoint /†;DAGGER/
+aleph /ℵ;ALEF SYMBOL/
+alpha /α;GREEK SMALL LETTER ALPHA/
+amalg /∐;N-ARY COPRODUCT/
+and /∧;LOGICAL AND/
+angle /∠;ANGLE/
+angmsd /∡;MEASURED ANGLE/
+angrtvb /⊾;RIGHT ANGLE WITH ARC/
+angsph /∢;SPHERICAL ANGLE/
+aoint /∳;ANTICLOCKWISE CONTOUR INTEGRAL/
+approx /≈;ALMOST EQUAL TO/
+approxeq /≊;ALMOST EQUAL OR EQUAL TO/
+arc /⏜;TOP PARENTHESIS/
+asmash /⬆;UPWARDS BLACK ARROW/
+ast /∗;ASTERISK OPERATOR/
+asymp /≍;EQUIVALENT TO/
+atop /¦;BROKEN BAR/
+backsim /∽;REVERSED TILDE/
+backsimeq /⋍;REVERSED TILDE EQUALS/
+bar /̅;COMBINING OVERLINE/
+because /∵;BECAUSE/
+begin /〖;LEFT WHITE LENTICULAR BRACKET/
+belongs /∈;ELEMENT OF/
+below /┬;BOX DRAWINGS LIGHT DOWN AND HORIZONTAL/
+bet /ℶ;BET SYMBOL/
+beta /β;GREEK SMALL LETTER BETA/
+beth /ℶ;BET SYMBOL/
+between /≬;BETWEEN/
+biconditional /↔;LEFT RIGHT ARROW/
+bigcap /⋂;N-ARY INTERSECTION/
+bigcapdot /⨃;N-ARY UNION OPERATOR WITH DOT/
+bigcup /⋃;N-ARY UNION/
+bigodot /⨀;N-ARY CIRCLED DOT OPERATOR/
+bigoplus /⨁;N-ARY CIRCLED PLUS OPERATOR/
+bigotimes /⨂;N-ARY CIRCLED TIMES OPERATOR/
+bigsqcap /⨅;N-ARY SQUARE INTERSECTION OPERATOR/
+bigsqcup /⨆;N-ARY SQUARE UNION OPERATOR/
+bigudot /⨃;N-ARY UNION OPERATOR WITH DOT/
+biguplus /⨄;N-ARY UNION OPERATOR WITH PLUS/
+bigvee /⋁;N-ARY LOGICAL OR/
+bigwedge /⋀;N-ARY LOGICAL AND/
+binomial /(a+b)^n=∑_(k=0)^n ▒(n¦k)a^k b^(n-k);LEFT PARENTHESIS/
+bot /⊥;UP TACK/
+bowtie /⋈;BOWTIE/
+box /□;WHITE SQUARE/
+boxdot /⊡;SQUARED DOT OPERATOR/
+boxminus /⊟;SQUARED MINUS/
+boxplus /⊞;SQUARED PLUS/
+boxtimes /⊠;SQUARED TIMES/
+bra /⟨;MATHEMATICAL LEFT ANGLE BRACKET/
+break /⤶;ARROW POINTING DOWNWARDS THEN CURVING LEFTWARDS/
+breve /̆;COMBINING BREVE/
+bullet /∙;BULLET OPERATOR/
+bumpe /≏;DIFFERENCE BETWEEN/
+bumpeq /≎;GEOMETRICALLY EQUIVALENT TO/
+cap /∩;INTERSECTION/
+cases /Ⓒ;CIRCLED LATIN CAPITAL LETTER C/
+cbrt /∛;CUBE ROOT/
+cdot /⋅;DOT OPERATOR/
+cdots /⋯;MIDLINE HORIZONTAL ELLIPSIS/
+cents /¢;CENT SIGN/
+check /̌;COMBINING CARON/
+chi /χ;GREEK SMALL LETTER CHI/
+circ /∘;RING OPERATOR/
+circeq /≗;RING EQUAL TO/
+circle /◯;LARGE CIRCLE/
+circlearrowleft /↺;ANTICLOCKWISE OPEN CIRCLE ARROW/
+circlearrowright /↻;CLOCKWISE OPEN CIRCLE ARROW/
+circledot /⊙;CIRCLED DOT OPERATOR/
+close /┤;BOX DRAWINGS LIGHT VERTICAL AND LEFT/
+clubsuit /♣;BLACK CLUB SUIT/
+coint /∲;CLOCKWISE CONTOUR INTEGRAL/
+comp /∘;RING OPERATOR/
+complement /∁;COMPLEMENT/
+cong /≅;APPROXIMATELY EQUAL TO/
+contains /∋;CONTAINS AS MEMBER/
+contradiction /⊥;UP TACK/
+coprod /∐;N-ARY COPRODUCT/
+corr /ρ;GREEK SMALL LETTER RHO/
+cup /∪;UNION/
+curlyvee /⋎;CURLY LOGICAL OR/
+curlywedge /⋏;CURLY LOGICAL AND/
+curvearrowleft /↶;ANTICLOCKWISE TOP SEMICIRCLE ARROW/
+curvearrowright /↷;CLOCKWISE TOP SEMICIRCLE ARROW/
+cwint /∱;CLOCKWISE INTEGRAL/
+dag /†;DAGGER/
+dagger /†;DAGGER/
+dalet /ℸ;DALET SYMBOL/
+daleth /ℸ;DALET SYMBOL/
+dasharrowleft /⇠;LEFTWARDS DASHED ARROW/
+dasharrowright /⇢;RIGHTWARDS DASHED ARROW/
+dashv /⊣;LEFT TACK/
+dd /ⅆ;DOUBLE-STRUCK ITALIC SMALL D/
+ddag /‡;DOUBLE DAGGER/
+ddagger /‡;DOUBLE DAGGER/
+ddddot /⃜;COMBINING FOUR DOTS ABOVE/
+dddot /⃛;COMBINING THREE DOTS ABOVE/
+ddot /̈;COMBINING DIAERESIS/
+ddots /⋱;DOWN RIGHT DIAGONAL ELLIPSIS/
+defeq /≝;EQUAL TO BY DEFINITION/
+deg /°;DEGREE SIGN/
+degC /℃;DEGREE CELSIUS/
+degc /℃;DEGREE CELSIUS/
+degf /℉;DEGREE FAHRENHEIT/
+degree /°;DEGREE SIGN/
+delta /δ;GREEK SMALL LETTER DELTA/
+diamond /⋄;DIAMOND OPERATOR/
+diamondsuit /♢;WHITE DIAMOND SUIT/
+directsum /⊕;CIRCLED PLUS/
+div /÷;DIVISION SIGN/
+divide /∣;DIVIDES/
+divideontimes /⋇;DIVISION TIMES/
+dot /̇;COMBINING DOT ABOVE/
+doteq /≐;APPROACHES THE LIMIT/
+dotminus /∸;DOT MINUS/
+dotplus /∔;DOT PLUS/
+dots /…;HORIZONTAL ELLIPSIS/
+doubleA /𝔸;/
+doubleB /𝔹;/
+doubleC /ℂ;DOUBLE-STRUCK CAPITAL C/
+doubleD /𝔻;/
+doubleE /𝔼;/
+doubleF /𝔽;/
+doubleG /𝔾;/
+doubleH /ℍ;DOUBLE-STRUCK CAPITAL H/
+doubleI /𝕀;/
+doubleJ /𝕁;/
+doubleK /𝕂;/
+doubleL /𝕃;/
+doubleM /𝕄;/
+doubleN /ℕ;DOUBLE-STRUCK CAPITAL N/
+doubleO /𝕆;/
+doubleP /ℙ;DOUBLE-STRUCK CAPITAL P/
+doubleQ /ℚ;DOUBLE-STRUCK CAPITAL Q/
+doubleR /ℝ;DOUBLE-STRUCK CAPITAL R/
+doubleS /𝕊;/
+doubleT /𝕋;/
+doubleU /𝕌;/
+doubleV /𝕍;/
+doubleW /𝕎;/
+doubleX /𝕏;/
+doubleY /𝕐;/
+doubleZ /ℤ;DOUBLE-STRUCK CAPITAL Z/
+doublea /𝕒;/
+doubleb /𝕓;/
+doublec /𝕔;/
+doubled /𝕕;/
+doublee /𝕖;/
+doublef /𝕗;/
+doubleg /𝕘;/
+doubleh /𝕙;/
+doublei /𝕚;/
+doubleint /∬;DOUBLE INTEGRAL/
+doublej /𝕛;/
+doublek /𝕜;/
+doublel /𝕝;/
+doublem /𝕞;/
+doublen /𝕟;/
+doubleo /𝕠;/
+doublep /𝕡;/
+doubleprime /″;DOUBLE PRIME/
+doubleq /𝕢;/
+doubler /𝕣;/
+doubles /𝕤;/
+doublet /𝕥;/
+doubleu /𝕦;/
+doublev /𝕧;/
+doublew /𝕨;/
+doublex /𝕩;/
+doubley /𝕪;/
+doublez /𝕫;/
+downarrow /↓;DOWNWARDS ARROW/
+downarrows /⇊;DOWNWARDS PAIRED ARROWS/
+downharpoonleft /⇃;DOWNWARDS HARPOON WITH BARB LEFTWARDS/
+downharpoonright /⇂;DOWNWARDS HARPOON WITH BARB RIGHTWARDS/
+dprime /″;DOUBLE PRIME/
+dsmash /⬇;DOWNWARDS BLACK ARROW/
+ee /ⅇ;DOUBLE-STRUCK ITALIC SMALL E/
+element /∈;ELEMENT OF/
+ell /ℓ;SCRIPT SMALL L/
+emptyset /∅;EMPTY SET/
+emsp / ;EM SPACE/
+end /〗;RIGHT WHITE LENTICULAR BRACKET/
+endproof /∎;END OF PROOF/
+ensp / ;EN SPACE/
+entailment /⊨;TRUE/
+epar /⋕;EQUAL AND PARALLEL TO/
+epsilon /ϵ;GREEK LUNATE EPSILON SYMBOL/
+eqarray /█;FULL BLOCK/
+eqcirc /≖;RING IN EQUAL TO/
+eqgtr /⋟;EQUAL TO OR SUCCEEDS/
+eqless /⋞;EQUAL TO OR PRECEDES/
+equalparallel /⋕;EQUAL AND PARALLEL TO/
+equiv /≡;IDENTICAL TO/
+eta /η;GREEK SMALL LETTER ETA/
+eth /ð;LATIN SMALL LETTER ETH/
+euler /ℇ;EULER CONSTANT/
+euro /℮;ESTIMATED SYMBOL/
+exists /∃;THERE EXISTS/
+expect /𝔼;/
+fallingdotseq /≒;APPROXIMATELY EQUAL TO OR THE IMAGE OF/
+false /⊥;UP TACK/
+forall /∀;FOR ALL/
+forces /⊩;FORCES/
+foreach /∀;FOR ALL/
+forsome /∃;THERE EXISTS/
+frakturA /𝔄;/
+frakturB /𝔅;/
+frakturC /ℭ;BLACK-LETTER CAPITAL C/
+frakturD /𝔇;/
+frakturE /𝔈;/
+frakturF /𝔉;/
+frakturG /𝔊;/
+frakturH /ℌ;BLACK-LETTER CAPITAL H/
+frakturI /ℑ;BLACK-LETTER CAPITAL I/
+frakturJ /𝔍;/
+frakturK /𝔎;/
+frakturL /𝔏;/
+frakturM /𝔐;/
+frakturN /𝔑;/
+frakturO /𝔒;/
+frakturP /𝔓;/
+frakturQ /𝔔;/
+frakturR /ℜ;BLACK-LETTER CAPITAL R/
+frakturS /𝔖;/
+frakturT /𝔗;/
+frakturU /𝔘;/
+frakturV /𝔙;/
+frakturW /𝔚;/
+frakturX /𝔛;/
+frakturY /𝔜;/
+frakturZ /ℨ;BLACK-LETTER CAPITAL Z/
+fraktura /𝔞;/
+frakturb /𝔟;/
+frakturc /𝔠;/
+frakturd /𝔡;/
+frakture /𝔢;/
+frakturf /𝔣;/
+frakturg /𝔤;/
+frakturh /𝔥;/
+frakturi /𝔦;/
+frakturj /𝔧;/
+frakturk /𝔨;/
+frakturl /𝔩;/
+frakturm /𝔪;/
+frakturn /𝔫;/
+frakturo /𝔬;/
+frakturp /𝔭;/
+frakturq /𝔮;/
+frakturr /𝔯;/
+frakturs /𝔰;/
+frakturt /𝔱;/
+frakturu /𝔲;/
+frakturv /𝔳;/
+frakturw /𝔴;/
+frakturx /𝔵;/
+fraktury /𝔶;/
+frakturz /𝔷;/
+frown /⌑;SQUARE LOZENGE/
+funcapply /⁡;FUNCTION APPLICATION/
+gamma /γ;GREEK SMALL LETTER GAMMA/
+ge /≥;GREATER-THAN OR EQUAL TO/
+geq /≥;GREATER-THAN OR EQUAL TO/
+geqq /≧;GREATER-THAN OVER EQUAL TO/
+gets /←;LEFTWARDS ARROW/
+gg /≫;MUCH GREATER-THAN/
+ggg /⋙;VERY MUCH GREATER-THAN/
+gimel /ℷ;GIMEL SYMBOL/
+gneqq /≩;GREATER-THAN BUT NOT EQUAL TO/
+gnsim /⋧;GREATER-THAN BUT NOT EQUIVALENT TO/
+grad /∇;NABLA/
+grave /̀;COMBINING GRAVE ACCENT/
+gtrdot /⋗;GREATER-THAN WITH DOT/
+gtreqless /⋛;GREATER-THAN EQUAL TO OR LESS-THAN/
+gtrless /≷;GREATER-THAN OR LESS-THAN/
+gtrsim /≳;GREATER-THAN OR EQUIVALENT TO/
+hadamard /⊙;CIRCLED DOT OPERATOR/
+hairsp / ;HAIR SPACE/
+hat /̂;COMBINING CIRCUMFLEX ACCENT/
+hbar /ℏ;PLANCK CONSTANT OVER TWO PI/
+heartsuit /♡;WHITE HEART SUIT/
+hookleftarrow /↩;LEFTWARDS ARROW WITH HOOK/
+hookrightarrow /↪;RIGHTWARDS ARROW WITH HOOK/
+hphantom /⬄;LEFT RIGHT WHITE ARROW/
+hsmash /⬌;LEFT RIGHT BLACK ARROW/
+hvec /⃑;COMBINING RIGHT HARPOON ABOVE/
+identity /𝐈;/
+identitymatrix /(■(1&0&0@0&1&0@0&0&1));LEFT PARENTHESIS/
+ii /ⅈ;DOUBLE-STRUCK ITALIC SMALL I/
+iiiint /⨌;QUADRUPLE INTEGRAL OPERATOR/
+iiint /∭;TRIPLE INTEGRAL/
+iint /∬;DOUBLE INTEGRAL/
+imath /ı;LATIN SMALL LETTER DOTLESS I/
+implication /→;RIGHTWARDS ARROW/
+implies /→;RIGHTWARDS ARROW/
+in /∈;ELEMENT OF/
+inc /∆;INCREMENT/
+infinity /∞;INFINITY/
+infty /∞;INFINITY/
+int /∫;INTEGRAL/
+integral /1/2π ∫_0^2π ▒ⅆθ/(a+b sin θ)=1/√(a^2-b^2);DIGIT ONE/
+intercal /⊺;INTERCALATE/
+intersection /∩;INTERSECTION/
+iota /ι;GREEK SMALL LETTER IOTA/
+itimes /⁢;INVISIBLE TIMES/
+j /Jay;LATIN CAPITAL LETTER J/
+jj /ⅉ;DOUBLE-STRUCK ITALIC SMALL J/
+jmath /ȷ;LATIN SMALL LETTER DOTLESS J/
+join /⋈;BOWTIE/
+kappa /κ;GREEK SMALL LETTER KAPPA/
+ket /⟩;MATHEMATICAL RIGHT ANGLE BRACKET/
+kron /⊗;CIRCLED TIMES/
+lambda /λ;GREEK SMALL LETTER LAMDA/
+land /∧;LOGICAL AND/
+langle /〈;LEFT-POINTING ANGLE BRACKET/
+laplace /∆;INCREMENT/
+lbbrack /⟦;MATHEMATICAL LEFT WHITE SQUARE BRACKET/
+lbrace /\{;REVERSE SOLIDUS/
+lbrack /[;LEFT SQUARE BRACKET/
+lceil /⌈;LEFT CEILING/
+ldiv /∕;DIVISION SLASH/
+ldivide /∕;DIVISION SLASH/
+ldots /…;HORIZONTAL ELLIPSIS/
+ldsh /↲;DOWNWARDS ARROW WITH TIP LEFTWARDS/
+le /≤;LESS-THAN OR EQUAL TO/
+left /├;BOX DRAWINGS LIGHT VERTICAL AND RIGHT/
+leftarrow /←;LEFTWARDS ARROW/
+leftarrowtail /↢;LEFTWARDS ARROW WITH TAIL/
+leftharpoondown /↽;LEFTWARDS HARPOON WITH BARB DOWNWARDS/
+leftharpoonup /↼;LEFTWARDS HARPOON WITH BARB UPWARDS/
+leftleftarrows /⇇;LEFTWARDS PAIRED ARROWS/
+leftrightarrow /↔;LEFT RIGHT ARROW/
+leftrightarrows /⇆;LEFTWARDS ARROW OVER RIGHTWARDS ARROW/
+leftrightharpoons /⇋;LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON/
+leftrightwavearrow /↭;LEFT RIGHT WAVE ARROW/
+leftsquigarrow /⇜;LEFTWARDS SQUIGGLE ARROW/
+leftthreetimes /⋋;LEFT SEMIDIRECT PRODUCT/
+leftwavearrow /↜;LEFTWARDS WAVE ARROW/
+leq /≤;LESS-THAN OR EQUAL TO/
+leqq /≦;LESS-THAN OVER EQUAL TO/
+lessdot /⋖;LESS-THAN WITH DOT/
+lesseqgtr /⋚;LESS-THAN EQUAL TO OR GREATER-THAN/
+lessgtr /≶;LESS-THAN OR GREATER-THAN/
+lesssim /≲;LESS-THAN OR EQUIVALENT TO/
+lfloor /⌊;LEFT FLOOR/
+lhvec /⃐;COMBINING LEFT HARPOON ABOVE/
+limit /lim_(n→∞)⁡〖(1+1/n)^n〗=e;LATIN SMALL LETTER L/
+line /⃡;COMBINING LEFT RIGHT ARROW ABOVE/
+ll /≪;MUCH LESS-THAN/
+lll /⋘;VERY MUCH LESS-THAN/
+lmoust /⎰;UPPER LEFT OR LOWER RIGHT CURLY BRACKET SECTION/
+lneqq /≨;LESS-THAN BUT NOT EQUAL TO/
+lnsim /⋦;LESS-THAN BUT NOT EQUIVALENT TO/
+longleftarrow /⟵;LONG LEFTWARDS ARROW/
+longleftrightarrow /⟷;LONG LEFT RIGHT ARROW/
+longmapsto /⟼;LONG RIGHTWARDS ARROW FROM BAR/
+longmapstoleft /⟻;LONG LEFTWARDS ARROW FROM BAR/
+longrightarrow /⟶;LONG RIGHTWARDS ARROW/
+looparrowleft /↫;LEFTWARDS ARROW WITH LOOP/
+looparrowright /↬;RIGHTWARDS ARROW WITH LOOP/
+lor /∨;LOGICAL OR/
+lrhar /⇋;LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON/
+ltimes /⋉;LEFT NORMAL FACTOR SEMIDIRECT PRODUCT/
+lvec /⃖;COMBINING LEFT ARROW ABOVE/
+mapsto /↦;RIGHTWARDS ARROW FROM BAR/
+mapstoleft /↤;LEFTWARDS ARROW FROM BAR/
+mathbb{N} /ℕ;DOUBLE-STRUCK CAPITAL N/
+mathbb{Q} /ℚ;DOUBLE-STRUCK CAPITAL Q/
+mathbb{R} /ℝ;DOUBLE-STRUCK CAPITAL R/
+mathbb{Z} /ℤ;DOUBLE-STRUCK CAPITAL Z/
+mathscr{B} /ℬ;SCRIPT CAPITAL B/
+mathscr{E} /ℰ;SCRIPT CAPITAL E/
+mathscr{F} /ℱ;SCRIPT CAPITAL F/
+mathscr{M} /ℳ;SCRIPT CAPITAL M/
+mathscr{R} /ℛ;SCRIPT CAPITAL R/
+mathscr{o} /ℴ;SCRIPT SMALL O/
+matrix /■;BLACK SQUARE/
+mean /μ;GREEK SMALL LETTER MU/
+measangle /∡;MEASURED ANGLE/
+medsp / ;MEDIUM MATHEMATICAL SPACE/
+mho /℧;INVERTED OHM SIGN/
+mid /∣;DIVIDES/
+middle /ⓜ;CIRCLED LATIN SMALL LETTER M/
+models /⊨;TRUE/
+mp /∓;MINUS-OR-PLUS SIGN/
+mu /μ;GREEK SMALL LETTER MU/
+muchgreater /≫;MUCH GREATER-THAN/
+muchless /≪;MUCH LESS-THAN/
+multimap /⊸;MULTIMAP/
+nLeftarrow /⇍;LEFTWARDS DOUBLE ARROW WITH STROKE/
+nLeftrightarrow /⇎;LEFT RIGHT DOUBLE ARROW WITH STROKE/
+nRightarrow /⇏;RIGHTWARDS DOUBLE ARROW WITH STROKE/
+nVDash /⊯;NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE/
+nVdash /⊮;DOES NOT FORCE/
+nabla /∇;NABLA/
+nand /⊼;NAND/
+napprox /≉;NOT ALMOST EQUAL TO/
+naryand /▒;MEDIUM SHADE/
+nasymp /≭;NOT EQUIVALENT TO/
+nbsp / ;NO-BREAK SPACE/
+ncong /≇;NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO/
+ne /≠;NOT EQUAL TO/
+nearrow /↗;NORTH EAST ARROW/
+neg /¬;NOT SIGN/
+neq /≠;NOT EQUAL TO/
+nequiv /≢;NOT IDENTICAL TO/
+nexists /∄;THERE DOES NOT EXIST/
+nge /≱;NEITHER GREATER-THAN NOR EQUAL TO/
+ngeq /≱;NEITHER GREATER-THAN NOR EQUAL TO/
+ngt /≯;NOT GREATER-THAN/
+ni /∋;CONTAINS AS MEMBER/
+nleftarrow /↚;LEFTWARDS ARROW WITH STROKE/
+nleftrightarrow /↮;LEFT RIGHT ARROW WITH STROKE/
+nleq /≰;NEITHER LESS-THAN NOR EQUAL TO/
+nless /≮;NOT LESS-THAN/
+nlt /≮;NOT LESS-THAN/
+nmid /∤;DOES NOT DIVIDE/
+nor /⊽;NOR/
+norm /‖;DOUBLE VERTICAL LINE/
+not /¬;NOT SIGN/
+notapprox /≉;NOT ALMOST EQUAL TO/
+notcong /≇;NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO/
+notcontain /∌;DOES NOT CONTAIN AS MEMBER/
+notdivide /∤;DOES NOT DIVIDE/
+notelement /∉;NOT AN ELEMENT OF/
+notge /≱;NEITHER GREATER-THAN NOR EQUAL TO/
+notgeq /≱;NEITHER GREATER-THAN NOR EQUAL TO/
+notgt /≯;NOT GREATER-THAN/
+notin /∉;NOT AN ELEMENT OF/
+notle /≰;NEITHER LESS-THAN NOR EQUAL TO/
+notlt /≮;NOT LESS-THAN/
+notni /∌;DOES NOT CONTAIN AS MEMBER/
+notparallel /∦;NOT PARALLEL TO/
+notsubset /⊄;NOT A SUBSET OF/
+notsubseteq /⊈;NEITHER A SUBSET OF NOR EQUAL TO/
+notsuperset /⊅;NOT A SUPERSET OF/
+notsuperseteq /⊉;NEITHER A SUPERSET OF NOR EQUAL TO/
+nparallel /∦;NOT PARALLEL TO/
+nprec /⊀;DOES NOT PRECEDE/
+npreceq /⋠;DOES NOT PRECEDE OR EQUAL/
+nrightarrow /↛;RIGHTWARDS ARROW WITH STROKE/
+nsim /≁;NOT TILDE/
+nsimeq /≄;NOT ASYMPTOTICALLY EQUAL TO/
+nsqsubseteq /⋢;NOT SQUARE IMAGE OF OR EQUAL TO/
+nsqsupseteq /⋣;NOT SQUARE ORIGINAL OF OR EQUAL TO/
+nsub /⊄;NOT A SUBSET OF/
+nsubseteq /⊈;NEITHER A SUBSET OF NOR EQUAL TO/
+nsucc /⊁;DOES NOT SUCCEED/
+nsucceq /⋡;DOES NOT SUCCEED OR EQUAL/
+nsup /⊅;NOT A SUPERSET OF/
+nsupseteq /⊉;NEITHER A SUPERSET OF NOR EQUAL TO/
+ntriangleleft /⋪;NOT NORMAL SUBGROUP OF/
+ntrianglelefteq /⋬;NOT NORMAL SUBGROUP OF OR EQUAL TO/
+ntrianglerighteq /⋫;DOES NOT CONTAIN AS NORMAL SUBGROUP/
+nu /ν;GREEK SMALL LETTER NU/
+nvDash /⊭;NOT TRUE/
+nvdash /⊬;DOES NOT PROVE/
+nwarrow /↖;NORTH WEST ARROW/
+o /ο;GREEK SMALL LETTER OMICRON/
+oast /⊛;CIRCLED ASTERISK OPERATOR/
+ocirc /⊚;CIRCLED RING OPERATOR/
+odash /⊝;CIRCLED DASH/
+odot /⊙;CIRCLED DOT OPERATOR/
+of /▒;MEDIUM SHADE/
+oiiint /∰;VOLUME INTEGRAL/
+oiint /∯;SURFACE INTEGRAL/
+oint /∮;CONTOUR INTEGRAL/
+omega /ω;GREEK SMALL LETTER OMEGA/
+omicron /ο;GREEK SMALL LETTER OMICRON/
+ominus /⊖;CIRCLED MINUS/
+open /├;BOX DRAWINGS LIGHT VERTICAL AND RIGHT/
+oplus /⊕;CIRCLED PLUS/
+or /∨;LOGICAL OR/
+oslash /⊘;CIRCLED DIVISION SLASH/
+otimes /⊗;CIRCLED TIMES/
+overbar /¯;MACRON/
+overbrace /⏞;TOP CURLY BRACKET/
+overbracket /⎴;TOP SQUARE BRACKET/
+overline /¯;MACRON/
+overparen /⏜;TOP PARENTHESIS/
+overshell /⏠;TOP TORTOISE SHELL BRACKET/
+owns /∋;CONTAINS AS MEMBER/
+parallel /∥;PARALLEL TO/
+parallelogram /▱;WHITE PARALLELOGRAM/
+partial /∂;PARTIAL DIFFERENTIAL/
+perp /⊥;UP TACK/
+phantom /⟡;WHITE CONCAVE-SIDED DIAMOND/
+phi /ϕ;GREEK PHI SYMBOL/
+pi /π;GREEK SMALL LETTER PI/
+pitchfork /⋔;PITCHFORK/
+planck /ℎ;PLANCK CONSTANT/
+pm /±;PLUS-MINUS SIGN/
+pmatrix /⒨;PARENTHESIZED LATIN SMALL LETTER M/
+powerset /℘;SCRIPT CAPITAL P/
+pppprime /⁗;QUADRUPLE PRIME/
+ppprime /‴;TRIPLE PRIME/
+pprime /″;DOUBLE PRIME/
+prec /≺;PRECEDES/
+preceq /≼;PRECEDES OR EQUAL TO/
+precnsim /⋨;PRECEDES BUT NOT EQUIVALENT TO/
+precsim /≾;PRECEDES OR EQUIVALENT TO/
+prime /′;PRIME/
+prob /ℙ;DOUBLE-STRUCK CAPITAL P/
+prod /∏;N-ARY PRODUCT/
+propto /∝;PROPORTIONAL TO/
+proves /⊢;RIGHT TACK/
+psi /ψ;GREEK SMALL LETTER PSI/
+qdrt /∜;FOURTH ROOT/
+qed /∎;END OF PROOF/
+qprime /⁗;QUADRUPLE PRIME/
+quadprime /⁗;QUADRUPLE PRIME/
+quadratic /x=(-b±√(b^2-4ac))/2a;LATIN SMALL LETTER X/
+rad /㎭;SQUARE RAD/
+rangle /〉;RIGHT-POINTING ANGLE BRACKET/
+ratio /∶;RATIO/
+ray /⃗;COMBINING RIGHT ARROW ABOVE/
+rbrace /};RIGHT CURLY BRACKET/
+rbrack /];RIGHT SQUARE BRACKET/
+rceil /⌉;RIGHT CEILING/
+rddots /⋰;UP RIGHT DIAGONAL ELLIPSIS/
+rdsh /↳;DOWNWARDS ARROW WITH TIP RIGHTWARDS/
+rect /▭;WHITE RECTANGLE/
+repeat /¯;MACRON/
+repeating /¯;MACRON/
+rfloor /⌋;RIGHT FLOOR/
+rho /ρ;GREEK SMALL LETTER RHO/
+rhvec /⃑;COMBINING RIGHT HARPOON ABOVE/
+right /┤;BOX DRAWINGS LIGHT VERTICAL AND LEFT/
+rightangle /∟;RIGHT ANGLE/
+rightarrow /→;RIGHTWARDS ARROW/
+rightarrowtail /↣;RIGHTWARDS ARROW WITH TAIL/
+rightharpoondown /⇁;RIGHTWARDS HARPOON WITH BARB DOWNWARDS/
+rightharpoonup /⇀;RIGHTWARDS HARPOON WITH BARB UPWARDS/
+rightleftarrows /⇄;RIGHTWARDS ARROW OVER LEFTWARDS ARROW/
+rightleftharpoons /⇌;RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON/
+rightrightarrows /⇉;RIGHTWARDS PAIRED ARROWS/
+rightsquigarrow /⇝;RIGHTWARDS SQUIGGLE ARROW/
+rightthreetimes /⋌;RIGHT SEMIDIRECT PRODUCT/
+rightwavearrow /↝;RIGHTWARDS WAVE ARROW/
+risingdotseq /≓;IMAGE OF OR APPROXIMATELY EQUAL TO/
+rmoust /⎱;UPPER RIGHT OR LOWER LEFT CURLY BRACKET SECTION/
+root /⒭;PARENTHESIZED LATIN SMALL LETTER R/
+rtimes /⋊;RIGHT NORMAL FACTOR SEMIDIRECT PRODUCT/
+rtriangle /⊿;RIGHT TRIANGLE/
+scriptA /𝒜;/
+scriptB /ℬ;SCRIPT CAPITAL B/
+scriptC /𝒞;/
+scriptD /𝒟;/
+scriptE /ℰ;SCRIPT CAPITAL E/
+scriptF /ℱ;SCRIPT CAPITAL F/
+scriptG /𝒢;/
+scriptH /ℋ;SCRIPT CAPITAL H/
+scriptI /ℐ;SCRIPT CAPITAL I/
+scriptJ /𝒥;/
+scriptK /𝒦;/
+scriptL /ℒ;SCRIPT CAPITAL L/
+scriptM /ℳ;SCRIPT CAPITAL M/
+scriptN /𝒩;/
+scriptO /𝒪;/
+scriptP /𝒫;/
+scriptQ /𝒬;/
+scriptR /ℛ;SCRIPT CAPITAL R/
+scriptS /𝒮;/
+scriptT /𝒯;/
+scriptU /𝒰;/
+scriptV /𝒱;/
+scriptW /𝒲;/
+scriptX /𝒳;/
+scriptY /𝒴;/
+scriptZ /𝒵;/
+scripta /𝒶;/
+scriptb /𝒷;/
+scriptc /𝒸;/
+scriptd /𝒹;/
+scripte /ℯ;SCRIPT SMALL E/
+scriptf /𝒻;/
+scriptg /ℊ;SCRIPT SMALL G/
+scripth /𝒽;/
+scripti /𝒾;/
+scriptj /𝒿;/
+scriptk /𝓀;/
+scriptl /ℓ;SCRIPT SMALL L/
+scriptm /𝓂;/
+scriptn /𝓃;/
+scripto /ℴ;SCRIPT SMALL O/
+scriptp /𝓅;/
+scriptq /𝓆;/
+scriptr /𝓇;/
+scripts /𝓈;/
+scriptt /𝓉;/
+scriptu /𝓊;/
+scriptv /𝓋;/
+scriptw /𝓌;/
+scriptx /𝓍;/
+scripty /𝓎;/
+scriptz /𝓏;/
+sdiv /⁄;FRACTION SLASH/
+sdivide /⁄;FRACTION SLASH/
+searrow /↘;SOUTH EAST ARROW/
+seg /¯;MACRON/
+setminus /∖;SET MINUS/
+sigma /σ;GREEK SMALL LETTER SIGMA/
+sim /∼;TILDE OPERATOR/
+simeq /≃;ASYMPTOTICALLY EQUAL TO/
+smash /⬍;UP DOWN BLACK ARROW/
+smile /⌣;SMILE/
+spadesuit /♠;BLACK SPADE SUIT/
+sqcap /⊓;SQUARE CAP/
+sqcup /⊔;SQUARE CUP/
+sqrt /√;SQUARE ROOT/
+sqsubset /⊏;SQUARE IMAGE OF/
+sqsubseteq /⊑;SQUARE IMAGE OF OR EQUAL TO/
+sqsuperseteq /⊒;SQUARE ORIGINAL OF OR EQUAL TO/
+sqsupset /⊐;SQUARE ORIGINAL OF/
+sqsupseteq /⊒;SQUARE ORIGINAL OF OR EQUAL TO/
+star /⋆;STAR OPERATOR/
+stddev /σ;GREEK SMALL LETTER SIGMA/
+subset /⊂;SUBSET OF/
+subseteq /⊆;SUBSET OF OR EQUAL TO/
+subsetneq /⊊;SUBSET OF WITH NOT EQUAL TO/
+subsetnoteq /⊊;SUBSET OF WITH NOT EQUAL TO/
+succ /≻;SUCCEEDS/
+succeq /≽;SUCCEEDS OR EQUAL TO/
+succnsim /⋩;SUCCEEDS BUT NOT EQUIVALENT TO/
+succsim /≿;SUCCEEDS OR EQUIVALENT TO/
+sum /∑;N-ARY SUMMATION/
+superset /⊃;SUPERSET OF/
+superseteq /⊇;SUPERSET OF OR EQUAL TO/
+supersetnoteq /⊋;SUPERSET OF WITH NOT EQUAL TO/
+supset /⊃;SUPERSET OF/
+supseteq /⊇;SUPERSET OF OR EQUAL TO/
+supsetneq /⊋;SUPERSET OF WITH NOT EQUAL TO/
+supsetnoteq /⊋;SUPERSET OF WITH NOT EQUAL TO/
+swarrow /↙;SOUTH WEST ARROW/
+tau /τ;GREEK SMALL LETTER TAU/
+tautology /⊤;DOWN TACK/
+therefore /∴;THEREFORE/
+theta /θ;GREEK SMALL LETTER THETA/
+thicksp / ;FOUR-PER-EM SPACE/
+thinsp / ;SIX-PER-EM SPACE/
+tilde /̃;COMBINING TILDE/
+times /×;MULTIPLICATION SIGN/
+to /→;RIGHTWARDS ARROW/
+top /⊤;DOWN TACK/
+tprime /‴;TRIPLE PRIME/
+triangle /△;WHITE UP-POINTING TRIANGLE/
+trianglelefteq /⊴;NORMAL SUBGROUP OF OR EQUAL TO/
+trianglerighteq /⊵;CONTAINS AS NORMAL SUBGROUP OR EQUAL TO/
+tripleint /∭;TRIPLE INTEGRAL/
+tripleprime /‴;TRIPLE PRIME/
+true /⊨;TRUE/
+turnedF /Ⅎ;TURNED CAPITAL F/
+turnediota /℩;TURNED GREEK SMALL LETTER IOTA/
+tvec /⃡;COMBINING LEFT RIGHT ARROW ABOVE/
+twoheadleftarrow /↞;LEFTWARDS TWO HEADED ARROW/
+twoheadrightarrow /↠;RIGHTWARDS TWO HEADED ARROW/
+ubar /̲;COMBINING LOW LINE/
+underbar /▁;LOWER ONE EIGHTH BLOCK/
+underbrace /⏟;BOTTOM CURLY BRACKET/
+underbracket /⎵;BOTTOM SQUARE BRACKET/
+underline /▱;WHITE PARALLELOGRAM/
+underparen /⏝;BOTTOM PARENTHESIS/
+union /∪;UNION/
+uparrow /↑;UPWARDS ARROW/
+updownarrow /↕;UP DOWN ARROW/
+upharpoonleft /↿;UPWARDS HARPOON WITH BARB LEFTWARDS/
+upharpoonright /↾;UPWARDS HARPOON WITH BARB RIGHTWARDS/
+uplus /⊎;MULTISET UNION/
+upsilon /υ;GREEK SMALL LETTER UPSILON/
+upuparrows /⇈;UPWARDS PAIRED ARROWS/
+vDash /⊩;FORCES/
+varepsilon /ε;GREEK SMALL LETTER EPSILON/
+varkappa /ϰ;GREEK KAPPA SYMBOL/
+varphi /φ;GREEK SMALL LETTER PHI/
+varpi /ϖ;GREEK PI SYMBOL/
+varrho /ϱ;GREEK RHO SYMBOL/
+varsigma /ς;GREEK SMALL LETTER FINAL SIGMA/
+vartheta /ϑ;GREEK THETA SYMBOL/
+vartriangle /⊿;RIGHT TRIANGLE/
+vartriangleleft /⊲;NORMAL SUBGROUP OF/
+vartriangleright /⊳;CONTAINS AS NORMAL SUBGROUP/
+vbar /│;BOX DRAWINGS LIGHT VERTICAL/
+vdash /⊢;RIGHT TACK/
+vdots /⋮;VERTICAL ELLIPSIS/
+vec /⃗;COMBINING RIGHT ARROW ABOVE/
+vee /∨;LOGICAL OR/
+vert /|;VERTICAL LINE/
+vinculum /¯;MACRON/
+vphantom /⇳;UP DOWN WHITE ARROW/
+vthicksp / ;THREE-PER-EM SPACE/
+wedge /∧;LOGICAL AND/
+wp /℘;SCRIPT CAPITAL P/
+wr /≀;WREATH PRODUCT/
+xi /ξ;GREEK SMALL LETTER XI/
+xnor /⊙;CIRCLED DOT OPERATOR/
+xor /⊕;CIRCLED PLUS/
+zeta /ζ;GREEK SMALL LETTER ZETA/
+zwnj /‌;ZERO WIDTH NON-JOINER/
+zwsp /​;ZERO WIDTH SPACE/
+~= /≅;APPROXIMATELY EQUAL TO/

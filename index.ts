@@ -6,6 +6,30 @@ type AutoCorrectList = Array<AutoCorrectEntry>
 
 const aclList = await parseACL("MSO0127.acl");
 
+const cpNameMap = new Map<number, string>();
+await fetch("https://www.unicode.org/Public/UNIDATA/UnicodeData.txt")
+    .then(res => res.text())
+    .then(text => text.split("\n").forEach(line => {
+        const parts = line.split(";");
+        cpNameMap.set(parseInt(parts[0]!, 16), parts[1]!);
+    }))
+
+const dictFile = Bun.file("SKK-JISYO.math");
+if (await dictFile.exists()) {
+    await dictFile.unlink();
+}
+const writer = dictFile.writer();
+
+await writer.write(";;; -*- coding: utf-8 -*-\n;; okuri-ari entries.\n;; okuri-nasi entries.\n");
+for (const entry of aclList) {
+    if (entry.before.startsWith("\\")) {
+        await writer.write(entry.before.slice(1));
+    } else {
+        await writer.write(entry.before);
+    }
+    await writer.write(` /${entry.after};${cpNameMap.get(entry.after.charCodeAt(0)) || ""}/\n`);
+}
+
 async function parseACL(aclFile: string): Promise<AutoCorrectList> {
     const dataView = await Bun.file(aclFile).arrayBuffer().then(buffer => new DataView(buffer));
 
@@ -34,7 +58,7 @@ async function parseACL(aclFile: string): Promise<AutoCorrectList> {
         pointer += 2 * afterLength;
         pointer += 2; // NULL
         list.push({ before, after });
-        console.log(`before: ${before}, after: ${after}`);
+        // console.log(`before: ${before}, after: ${after}`);
     }
     // console.log(`autocorrect count: ${list.length}`);
 
