@@ -198,60 +198,60 @@ doteq /≐;APPROACHES THE LIMIT/
 dotminus /∸;DOT MINUS/
 dotplus /∔;DOT PLUS/
 dots /…;HORIZONTAL ELLIPSIS/
-doubleA /𝔸;/
-doubleB /𝔹;/
+doubleA /𝔸;MATHEMATICAL DOUBLE-STRUCK CAPITAL A/
+doubleB /𝔹;MATHEMATICAL DOUBLE-STRUCK CAPITAL B/
 doubleC /ℂ;DOUBLE-STRUCK CAPITAL C/
-doubleD /𝔻;/
-doubleE /𝔼;/
-doubleF /𝔽;/
-doubleG /𝔾;/
+doubleD /𝔻;MATHEMATICAL DOUBLE-STRUCK CAPITAL D/
+doubleE /𝔼;MATHEMATICAL DOUBLE-STRUCK CAPITAL E/
+doubleF /𝔽;MATHEMATICAL DOUBLE-STRUCK CAPITAL F/
+doubleG /𝔾;MATHEMATICAL DOUBLE-STRUCK CAPITAL G/
 doubleH /ℍ;DOUBLE-STRUCK CAPITAL H/
-doubleI /𝕀;/
-doubleJ /𝕁;/
-doubleK /𝕂;/
-doubleL /𝕃;/
-doubleM /𝕄;/
+doubleI /𝕀;MATHEMATICAL DOUBLE-STRUCK CAPITAL I/
+doubleJ /𝕁;MATHEMATICAL DOUBLE-STRUCK CAPITAL J/
+doubleK /𝕂;MATHEMATICAL DOUBLE-STRUCK CAPITAL K/
+doubleL /𝕃;MATHEMATICAL DOUBLE-STRUCK CAPITAL L/
+doubleM /𝕄;MATHEMATICAL DOUBLE-STRUCK CAPITAL M/
 doubleN /ℕ;DOUBLE-STRUCK CAPITAL N/
-doubleO /𝕆;/
+doubleO /𝕆;MATHEMATICAL DOUBLE-STRUCK CAPITAL O/
 doubleP /ℙ;DOUBLE-STRUCK CAPITAL P/
 doubleQ /ℚ;DOUBLE-STRUCK CAPITAL Q/
 doubleR /ℝ;DOUBLE-STRUCK CAPITAL R/
-doubleS /𝕊;/
-doubleT /𝕋;/
-doubleU /𝕌;/
-doubleV /𝕍;/
-doubleW /𝕎;/
-doubleX /𝕏;/
-doubleY /𝕐;/
+doubleS /𝕊;MATHEMATICAL DOUBLE-STRUCK CAPITAL S/
+doubleT /𝕋;MATHEMATICAL DOUBLE-STRUCK CAPITAL T/
+doubleU /𝕌;MATHEMATICAL DOUBLE-STRUCK CAPITAL U/
+doubleV /𝕍;MATHEMATICAL DOUBLE-STRUCK CAPITAL V/
+doubleW /𝕎;MATHEMATICAL DOUBLE-STRUCK CAPITAL W/
+doubleX /𝕏;MATHEMATICAL DOUBLE-STRUCK CAPITAL X/
+doubleY /𝕐;MATHEMATICAL DOUBLE-STRUCK CAPITAL Y/
 doubleZ /ℤ;DOUBLE-STRUCK CAPITAL Z/
-doublea /𝕒;/
-doubleb /𝕓;/
-doublec /𝕔;/
-doubled /𝕕;/
-doublee /𝕖;/
-doublef /𝕗;/
-doubleg /𝕘;/
-doubleh /𝕙;/
-doublei /𝕚;/
+doublea /𝕒;MATHEMATICAL DOUBLE-STRUCK SMALL A/
+doubleb /𝕓;MATHEMATICAL DOUBLE-STRUCK SMALL B/
+doublec /𝕔;MATHEMATICAL DOUBLE-STRUCK SMALL C/
+doubled /𝕕;MATHEMATICAL DOUBLE-STRUCK SMALL D/
+doublee /𝕖;MATHEMATICAL DOUBLE-STRUCK SMALL E/
+doublef /𝕗;MATHEMATICAL DOUBLE-STRUCK SMALL F/
+doubleg /𝕘;MATHEMATICAL DOUBLE-STRUCK SMALL G/
+doubleh /𝕙;MATHEMATICAL DOUBLE-STRUCK SMALL H/
+doublei /𝕚;MATHEMATICAL DOUBLE-STRUCK SMALL I/
 doubleint /∬;DOUBLE INTEGRAL/
-doublej /𝕛;/
-doublek /𝕜;/
-doublel /𝕝;/
-doublem /𝕞;/
-doublen /𝕟;/
-doubleo /𝕠;/
-doublep /𝕡;/
+doublej /𝕛;MATHEMATICAL DOUBLE-STRUCK SMALL J/
+doublek /𝕜;MATHEMATICAL DOUBLE-STRUCK SMALL K/
+doublel /𝕝;MATHEMATICAL DOUBLE-STRUCK SMALL L/
+doublem /𝕞;MATHEMATICAL DOUBLE-STRUCK SMALL M/
+doublen /𝕟;MATHEMATICAL DOUBLE-STRUCK SMALL N/
+doubleo /𝕠;MATHEMATICAL DOUBLE-STRUCK SMALL O/
+doublep /𝕡;MATHEMATICAL DOUBLE-STRUCK SMALL P/
 doubleprime /″;DOUBLE PRIME/
-doubleq /𝕢;/
-doubler /𝕣;/
-doubles /𝕤;/
-doublet /𝕥;/
-doubleu /𝕦;/
-doublev /𝕧;/
-doublew /𝕨;/
-doublex /𝕩;/
-doubley /𝕪;/
-doublez /𝕫;/
+doubleq /𝕢;MATHEMATICAL DOUBLE-STRUCK SMALL Q/
+doubler /𝕣;MATHEMATICAL DOUBLE-STRUCK SMALL R/
+doubles /𝕤;MATHEMATICAL DOUBLE-STRUCK SMALL S/
+doublet /𝕥;MATHEMATICAL DOUBLE-STRUCK SMALL T/
+doubleu /𝕦;MATHEMATICAL DOUBLE-STRUCK SMALL U/
+doublev /𝕧;MATHEMATICAL DOUBLE-STRUCK SMALL V/
+doublew /𝕨;MATHEMATICAL DOUBLE-STRUCK SMALL W/
+doublex /𝕩;MATHEMATICAL DOUBLE-STRUCK SMALL X/
+doubley /𝕪;MATHEMATICAL DOUBLE-STRUCK SMALL Y/
+doublez /𝕫;MATHEMATICAL DOUBLE-STRUCK SMALL Z/
 downarrow /↓;DOWNWARDS ARROW/
 downarrows /⇊;DOWNWARDS PAIRED ARROWS/
 downharpoonleft /⇃;DOWNWARDS HARPOON WITH BARB LEFTWARDS/
@@ -280,65 +280,65 @@ eth /ð;LATIN SMALL LETTER ETH/
 euler /ℇ;EULER CONSTANT/
 euro /℮;ESTIMATED SYMBOL/
 exists /∃;THERE EXISTS/
-expect /𝔼;/
+expect /𝔼;MATHEMATICAL DOUBLE-STRUCK CAPITAL E/
 fallingdotseq /≒;APPROXIMATELY EQUAL TO OR THE IMAGE OF/
 false /⊥;UP TACK/
 forall /∀;FOR ALL/
 forces /⊩;FORCES/
 foreach /∀;FOR ALL/
 forsome /∃;THERE EXISTS/
-frakturA /𝔄;/
-frakturB /𝔅;/
+frakturA /𝔄;MATHEMATICAL FRAKTUR CAPITAL A/
+frakturB /𝔅;MATHEMATICAL FRAKTUR CAPITAL B/
 frakturC /ℭ;BLACK-LETTER CAPITAL C/
-frakturD /𝔇;/
-frakturE /𝔈;/
-frakturF /𝔉;/
-frakturG /𝔊;/
+frakturD /𝔇;MATHEMATICAL FRAKTUR CAPITAL D/
+frakturE /𝔈;MATHEMATICAL FRAKTUR CAPITAL E/
+frakturF /𝔉;MATHEMATICAL FRAKTUR CAPITAL F/
+frakturG /𝔊;MATHEMATICAL FRAKTUR CAPITAL G/
 frakturH /ℌ;BLACK-LETTER CAPITAL H/
 frakturI /ℑ;BLACK-LETTER CAPITAL I/
-frakturJ /𝔍;/
-frakturK /𝔎;/
-frakturL /𝔏;/
-frakturM /𝔐;/
-frakturN /𝔑;/
-frakturO /𝔒;/
-frakturP /𝔓;/
-frakturQ /𝔔;/
+frakturJ /𝔍;MATHEMATICAL FRAKTUR CAPITAL J/
+frakturK /𝔎;MATHEMATICAL FRAKTUR CAPITAL K/
+frakturL /𝔏;MATHEMATICAL FRAKTUR CAPITAL L/
+frakturM /𝔐;MATHEMATICAL FRAKTUR CAPITAL M/
+frakturN /𝔑;MATHEMATICAL FRAKTUR CAPITAL N/
+frakturO /𝔒;MATHEMATICAL FRAKTUR CAPITAL O/
+frakturP /𝔓;MATHEMATICAL FRAKTUR CAPITAL P/
+frakturQ /𝔔;MATHEMATICAL FRAKTUR CAPITAL Q/
 frakturR /ℜ;BLACK-LETTER CAPITAL R/
-frakturS /𝔖;/
-frakturT /𝔗;/
-frakturU /𝔘;/
-frakturV /𝔙;/
-frakturW /𝔚;/
-frakturX /𝔛;/
-frakturY /𝔜;/
+frakturS /𝔖;MATHEMATICAL FRAKTUR CAPITAL S/
+frakturT /𝔗;MATHEMATICAL FRAKTUR CAPITAL T/
+frakturU /𝔘;MATHEMATICAL FRAKTUR CAPITAL U/
+frakturV /𝔙;MATHEMATICAL FRAKTUR CAPITAL V/
+frakturW /𝔚;MATHEMATICAL FRAKTUR CAPITAL W/
+frakturX /𝔛;MATHEMATICAL FRAKTUR CAPITAL X/
+frakturY /𝔜;MATHEMATICAL FRAKTUR CAPITAL Y/
 frakturZ /ℨ;BLACK-LETTER CAPITAL Z/
-fraktura /𝔞;/
-frakturb /𝔟;/
-frakturc /𝔠;/
-frakturd /𝔡;/
-frakture /𝔢;/
-frakturf /𝔣;/
-frakturg /𝔤;/
-frakturh /𝔥;/
-frakturi /𝔦;/
-frakturj /𝔧;/
-frakturk /𝔨;/
-frakturl /𝔩;/
-frakturm /𝔪;/
-frakturn /𝔫;/
-frakturo /𝔬;/
-frakturp /𝔭;/
-frakturq /𝔮;/
-frakturr /𝔯;/
-frakturs /𝔰;/
-frakturt /𝔱;/
-frakturu /𝔲;/
-frakturv /𝔳;/
-frakturw /𝔴;/
-frakturx /𝔵;/
-fraktury /𝔶;/
-frakturz /𝔷;/
+fraktura /𝔞;MATHEMATICAL FRAKTUR SMALL A/
+frakturb /𝔟;MATHEMATICAL FRAKTUR SMALL B/
+frakturc /𝔠;MATHEMATICAL FRAKTUR SMALL C/
+frakturd /𝔡;MATHEMATICAL FRAKTUR SMALL D/
+frakture /𝔢;MATHEMATICAL FRAKTUR SMALL E/
+frakturf /𝔣;MATHEMATICAL FRAKTUR SMALL F/
+frakturg /𝔤;MATHEMATICAL FRAKTUR SMALL G/
+frakturh /𝔥;MATHEMATICAL FRAKTUR SMALL H/
+frakturi /𝔦;MATHEMATICAL FRAKTUR SMALL I/
+frakturj /𝔧;MATHEMATICAL FRAKTUR SMALL J/
+frakturk /𝔨;MATHEMATICAL FRAKTUR SMALL K/
+frakturl /𝔩;MATHEMATICAL FRAKTUR SMALL L/
+frakturm /𝔪;MATHEMATICAL FRAKTUR SMALL M/
+frakturn /𝔫;MATHEMATICAL FRAKTUR SMALL N/
+frakturo /𝔬;MATHEMATICAL FRAKTUR SMALL O/
+frakturp /𝔭;MATHEMATICAL FRAKTUR SMALL P/
+frakturq /𝔮;MATHEMATICAL FRAKTUR SMALL Q/
+frakturr /𝔯;MATHEMATICAL FRAKTUR SMALL R/
+frakturs /𝔰;MATHEMATICAL FRAKTUR SMALL S/
+frakturt /𝔱;MATHEMATICAL FRAKTUR SMALL T/
+frakturu /𝔲;MATHEMATICAL FRAKTUR SMALL U/
+frakturv /𝔳;MATHEMATICAL FRAKTUR SMALL V/
+frakturw /𝔴;MATHEMATICAL FRAKTUR SMALL W/
+frakturx /𝔵;MATHEMATICAL FRAKTUR SMALL X/
+fraktury /𝔶;MATHEMATICAL FRAKTUR SMALL Y/
+frakturz /𝔷;MATHEMATICAL FRAKTUR SMALL Z/
 frown /⌑;SQUARE LOZENGE/
 funcapply /⁡;FUNCTION APPLICATION/
 gamma /γ;GREEK SMALL LETTER GAMMA/
@@ -367,7 +367,7 @@ hookrightarrow /↪;RIGHTWARDS ARROW WITH HOOK/
 hphantom /⬄;LEFT RIGHT WHITE ARROW/
 hsmash /⬌;LEFT RIGHT BLACK ARROW/
 hvec /⃑;COMBINING RIGHT HARPOON ABOVE/
-identity /𝐈;/
+identity /𝐈;MATHEMATICAL BOLD CAPITAL I/
 identitymatrix /(■(1&0&0@0&1&0@0&0&1));LEFT PARENTHESIS/
 ii /ⅈ;DOUBLE-STRUCK ITALIC SMALL I/
 iiiint /⨌;QUADRUPLE INTEGRAL OPERATOR/
@@ -625,58 +625,58 @@ rmoust /⎱;UPPER RIGHT OR LOWER LEFT CURLY BRACKET SECTION/
 root /⒭;PARENTHESIZED LATIN SMALL LETTER R/
 rtimes /⋊;RIGHT NORMAL FACTOR SEMIDIRECT PRODUCT/
 rtriangle /⊿;RIGHT TRIANGLE/
-scriptA /𝒜;/
+scriptA /𝒜;MATHEMATICAL SCRIPT CAPITAL A/
 scriptB /ℬ;SCRIPT CAPITAL B/
-scriptC /𝒞;/
-scriptD /𝒟;/
+scriptC /𝒞;MATHEMATICAL SCRIPT CAPITAL C/
+scriptD /𝒟;MATHEMATICAL SCRIPT CAPITAL D/
 scriptE /ℰ;SCRIPT CAPITAL E/
 scriptF /ℱ;SCRIPT CAPITAL F/
-scriptG /𝒢;/
+scriptG /𝒢;MATHEMATICAL SCRIPT CAPITAL G/
 scriptH /ℋ;SCRIPT CAPITAL H/
 scriptI /ℐ;SCRIPT CAPITAL I/
-scriptJ /𝒥;/
-scriptK /𝒦;/
+scriptJ /𝒥;MATHEMATICAL SCRIPT CAPITAL J/
+scriptK /𝒦;MATHEMATICAL SCRIPT CAPITAL K/
 scriptL /ℒ;SCRIPT CAPITAL L/
 scriptM /ℳ;SCRIPT CAPITAL M/
-scriptN /𝒩;/
-scriptO /𝒪;/
-scriptP /𝒫;/
-scriptQ /𝒬;/
+scriptN /𝒩;MATHEMATICAL SCRIPT CAPITAL N/
+scriptO /𝒪;MATHEMATICAL SCRIPT CAPITAL O/
+scriptP /𝒫;MATHEMATICAL SCRIPT CAPITAL P/
+scriptQ /𝒬;MATHEMATICAL SCRIPT CAPITAL Q/
 scriptR /ℛ;SCRIPT CAPITAL R/
-scriptS /𝒮;/
-scriptT /𝒯;/
-scriptU /𝒰;/
-scriptV /𝒱;/
-scriptW /𝒲;/
-scriptX /𝒳;/
-scriptY /𝒴;/
-scriptZ /𝒵;/
-scripta /𝒶;/
-scriptb /𝒷;/
-scriptc /𝒸;/
-scriptd /𝒹;/
+scriptS /𝒮;MATHEMATICAL SCRIPT CAPITAL S/
+scriptT /𝒯;MATHEMATICAL SCRIPT CAPITAL T/
+scriptU /𝒰;MATHEMATICAL SCRIPT CAPITAL U/
+scriptV /𝒱;MATHEMATICAL SCRIPT CAPITAL V/
+scriptW /𝒲;MATHEMATICAL SCRIPT CAPITAL W/
+scriptX /𝒳;MATHEMATICAL SCRIPT CAPITAL X/
+scriptY /𝒴;MATHEMATICAL SCRIPT CAPITAL Y/
+scriptZ /𝒵;MATHEMATICAL SCRIPT CAPITAL Z/
+scripta /𝒶;MATHEMATICAL SCRIPT SMALL A/
+scriptb /𝒷;MATHEMATICAL SCRIPT SMALL B/
+scriptc /𝒸;MATHEMATICAL SCRIPT SMALL C/
+scriptd /𝒹;MATHEMATICAL SCRIPT SMALL D/
 scripte /ℯ;SCRIPT SMALL E/
-scriptf /𝒻;/
+scriptf /𝒻;MATHEMATICAL SCRIPT SMALL F/
 scriptg /ℊ;SCRIPT SMALL G/
-scripth /𝒽;/
-scripti /𝒾;/
-scriptj /𝒿;/
-scriptk /𝓀;/
+scripth /𝒽;MATHEMATICAL SCRIPT SMALL H/
+scripti /𝒾;MATHEMATICAL SCRIPT SMALL I/
+scriptj /𝒿;MATHEMATICAL SCRIPT SMALL J/
+scriptk /𝓀;MATHEMATICAL SCRIPT SMALL K/
 scriptl /ℓ;SCRIPT SMALL L/
-scriptm /𝓂;/
-scriptn /𝓃;/
+scriptm /𝓂;MATHEMATICAL SCRIPT SMALL M/
+scriptn /𝓃;MATHEMATICAL SCRIPT SMALL N/
 scripto /ℴ;SCRIPT SMALL O/
-scriptp /𝓅;/
-scriptq /𝓆;/
-scriptr /𝓇;/
-scripts /𝓈;/
-scriptt /𝓉;/
-scriptu /𝓊;/
-scriptv /𝓋;/
-scriptw /𝓌;/
-scriptx /𝓍;/
-scripty /𝓎;/
-scriptz /𝓏;/
+scriptp /𝓅;MATHEMATICAL SCRIPT SMALL P/
+scriptq /𝓆;MATHEMATICAL SCRIPT SMALL Q/
+scriptr /𝓇;MATHEMATICAL SCRIPT SMALL R/
+scripts /𝓈;MATHEMATICAL SCRIPT SMALL S/
+scriptt /𝓉;MATHEMATICAL SCRIPT SMALL T/
+scriptu /𝓊;MATHEMATICAL SCRIPT SMALL U/
+scriptv /𝓋;MATHEMATICAL SCRIPT SMALL V/
+scriptw /𝓌;MATHEMATICAL SCRIPT SMALL W/
+scriptx /𝓍;MATHEMATICAL SCRIPT SMALL X/
+scripty /𝓎;MATHEMATICAL SCRIPT SMALL Y/
+scriptz /𝓏;MATHEMATICAL SCRIPT SMALL Z/
 sdiv /⁄;FRACTION SLASH/
 sdivide /⁄;FRACTION SLASH/
 searrow /↘;SOUTH EAST ARROW/

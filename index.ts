@@ -27,7 +27,7 @@ for (const entry of aclList) {
     } else {
         await writer.write(entry.before);
     }
-    await writer.write(` /${entry.after};${cpNameMap.get(entry.after.charCodeAt(0)) || ""}/\n`);
+    await writer.write(` /${entry.after};${cpNameMap.get(entry.after.codePointAt(0)!) || ""}/\n`);
 }
 
 async function parseACL(aclFile: string): Promise<AutoCorrectList> {
